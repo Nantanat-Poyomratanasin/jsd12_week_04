@@ -1,0 +1,77 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+  @theme {
+    --font-caveat: 'Caveat', cursive;
+  }
+</style>
+</head>
+
+
+<body>
+
+  <main>
+
+    <div class="h-screen relative overflow-hidden">
+
+        <!-- Background gradient -->
+        <div class="absolute inset-0 bg-gradient-to-br from-[#a68c6a] via-[#d6b98f] to-[#f5ede3]"></div>
+
+        <!-- Glow effects -->
+        <div class="absolute w-96 h-96 bg-[#C3AC8D] rounded-full blur-3xl opacity-30 top-10 left-10"></div>
+        <div class="absolute w-96 h-96 bg-[#EBD5B7] rounded-full blur-3xl opacity-30 bottom-10 right-10"></div>
+
+
+        <!-- Overlay-->
+        <div class="absolute inset-0 bg-black/30 flex items-center justify-center">
+
+              <!--Popup -->
+              <div class="bg-white/80 backdrop-blur-lg rounded-2xl shadow-2xl w-[800px] h-[450px] p-[32px] min-w-[50px]">
+                
+                    <h1 class="text-2xl font-bold mb-3 text-center font-caveat">Welcome to Slurp Tea!</h1>
+
+                    <p class="font-caveat text-center">Thank you for visiting our shop. We'd love to provide you our sepecial offer !</p>
+
+                    <div  class="px-4 max-w-2xl my-3 mx-auto grid grid-cols-1 sm:grid-cols-2 items-center justify-center gap-[2rem] font-caveat">
+
+                          <div class="w-full max-w-[200px] h-full my-0 mx-auto border-3 rounded-[10px] p-3 object-center flex flex-col items-center">
+                              <h3 class="text-m font-bold mb-4 text-center font-caveat p-2">Buy 1 Get 1 on Menu Buble tea</h3>
+                              <img
+                                class="object-cover object-center w-[60px] h-auto max-w-full"
+                                src="bubble-tea.png"
+                                alt="bubble-tea"/>
+                          </div>
+
+                          <div class="w-full max-w-[200px] h-auto my-0 mx-auto border-3 rounded-[10px] p-3 object-center flex flex-col items-center">
+                              <h3 class="text-m font-bold m- text-center font-caveat p-2">Get 50% OFF</h3>
+                              <p class="font-caveat text-[12px] text-center [text-wrap:pretty]">Please redeem this code on any product</p>
+                              <span class="font-caveat my-3 border-2 border-double p-1">SAVE50</span>
+                              <img
+                                class="object-cover object-center w-[60px] h-auto max-w-full"
+                                src="discount-badge.png"
+                                alt="discount-badge"/>
+                          </div>
+
+
+                    </div>
+
+                    <button 
+                      class="bg-[#2D1C14] text-white w-full py-3 mt-3 rounded font-bold text-xl min-w-full"
+                    >Get started</button>
+
+              </div>
+
+        </div>
+
+      </div>
+  
+    
+  </main>
+ 
+</body>
+
+</html>
